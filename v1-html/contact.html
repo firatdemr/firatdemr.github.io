@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fırat Demir - Contact</title>
+  <meta name="description" content="Contact information and contact form of Fırat Demir." />
+  <meta name="keywords" content="Fırat Demir, computer engineering, Atlas University, personal website" />
+  <link rel="icon" href="images/favicon.svg" />
+</head>
+<body>
+  <div id="MainBox">
+
+    <!-- Header -->
+    <header id="Header">
+      <img src="images/firat.jpg" alt="Fırat Demir" title="Fırat Demir" width="72" height="94" />
+      <h1 title="Fırat Demir Personal Website">Fırat Demir Personal Website</h1>
+      <div id="Social">
+        <a href="https://www.linkedin.com/in/f%C4%B1ratdemir" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/firatdemr" target="_blank" rel="noopener">GitHub</a> |
+        <a href="mailto:ce.firat.demir@gmail.com">E-mail</a>
+      </div>
+    </header>
+
+    <!-- Main Menu -->
+    <nav id="MainMenu">
+      <ul>
+        <li><a href="index.html">Home Page</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="../v2-html-css-js/contact.html">Styled Version</a></li>
+      </ul>
+    </nav>
+
+    <!-- Content -->
+    <section id="Content">
+      <p>Istanbul, Türkiye</p>
+      <h2>Contact</h2>
+      <p>You can reach me by e-mail, LinkedIn or the form below.</p>
+      <p>E-mail: <a href="mailto:ce.firat.demir@gmail.com">ce.firat.demir@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/f%C4%B1ratdemir" target="_blank" rel="noopener">linkedin.com/in/fıratdemir</a></p>
+      <p>GitHub: <a href="https://github.com/firatdemr" target="_blank" rel="noopener">github.com/firatdemr</a></p>
+      <p>Location: Istanbul, Türkiye</p>
+
+      <h3>Contact Form</h3>
+      <form name="ContactForm" action="#" method="get">
+        <table border="1">
+          <tr><td><label for="txtName">Name:</label></td><td><input type="text" id="txtName" name="txtName" size="30" required placeholder="Enter your name" /></td></tr>
+          <tr><td><label for="txtEmail">Email:</label></td><td><input type="email" id="txtEmail" name="txtEmail" size="30" required placeholder="Enter e-mail" /></td></tr>
+          <tr><td><label for="cmbSubject">Subject:</label></td><td>
+            <select id="cmbSubject" name="cmbSubject">
+              <option>Job Offer</option>
+              <option selected>Question</option>
+              <option>Other</option>
+            </select>
+          </td></tr>
+          <tr><td>Reply by:</td><td>
+            <label><input type="radio" name="rdbReply" value="Email" checked /> Email</label>
+            <label><input type="radio" name="rdbReply" value="LinkedIn" /> LinkedIn</label>
+          </td></tr>
+          <tr><td><label for="txtMessage">Message:</label></td><td><textarea id="txtMessage" name="txtMessage" rows="4" cols="35" required></textarea></td></tr>
+          <tr><td>Confirm:</td><td><label><input type="checkbox" name="chkConfirm" required /> The information is correct</label></td></tr>
+        </table>
+        <br />
+        <input type="submit" value="Send" />
+        <input type="reset" value="Cancel" />
+      </form>
+    </section>
+
+    <!-- Side Menu -->
+    <aside id="SideMenu">
+      <h3>My Skills</h3>
+      <ul>
+        <li>Java</li>
+        <li>C</li>
+        <li>Object-Oriented Programming</li>
+        <li>Algorithms and Data Structures</li>
+        <li>Problem Solving</li>
+      </ul>
+    </aside>
+
+    <!-- Footer -->
+    <footer id="Footer">
+      <p>Copyright &copy; 2026: <a href="mailto:ce.firat.demir@gmail.com">Fırat Demir</a> <a href="#Header">Back to top &uarr;</a></p>
+    </footer>
+
+  </div>
+</body>
+</html>
