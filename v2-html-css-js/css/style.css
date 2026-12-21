@@ -654,16 +654,26 @@ input[type=reset]:hover,
     border-color: #1F4FD1;
 }
 @media (max-width: 640px) {
+    /* phone: all 6 links stay side by side in one row */
     #MainMenu ul {
-        flex-wrap: wrap;
-        justify-content: flex-start;
-        gap: 0 14px;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        white-space: nowrap;
+        overflow-x: auto;
+    }
+    #MainMenu li a {
+        font-size: 12px;
     }
     #MainMenu li.version-switch {
         float: none;
     }
+    /* on the phone the button only says "HTML" */
+    #MainMenu li.version-switch span {
+        display: none;
+    }
     #MainMenu li.version-switch a {
-        padding: 6px 10px;
-        margin: 4px 0 8px;
+        padding: 4px 8px;
+        margin: 0px;
     }
 }
