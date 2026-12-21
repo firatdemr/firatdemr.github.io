@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fırat Demir - Courses</title>
+  <meta name="description" content="Courses taken by Fırat Demir in the Computer Engineering program." />
+  <meta name="keywords" content="Fırat Demir, computer engineering, Atlas University, personal website" />
+  <link rel="icon" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js"></script>
+</head>
+<body>
+  <div id="MainBox">
+
+    <!-- Header -->
+    <header id="Header">
+      <img src="images/firat.jpg" alt="Fırat Demir" title="Fırat Demir" width="72" height="94" />
+      <h1 title="Fırat Demir Personal Website">Fırat Demir <span>Personal Website</span></h1>
+      <div id="Social">
+        <a href="https://www.linkedin.com/in/f%C4%B1ratdemir" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://github.com/firatdemr" target="_blank" rel="noopener">GitHub</a> |
+        <a href="mailto:ce.firat.demir@gmail.com">E-mail</a>
+      </div>
+    </header>
+
+    <!-- Main Menu -->
+    <nav id="MainMenu">
+      <ul>
+        <li><a href="index.html">Home Page</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="courses.html" class="active">Courses</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="version-switch"><a href="../v1-html/courses.html">HTML Version</a></li>
+      </ul>
+    </nav>
+
+    <!-- Content -->
+    <section id="Content">
+      <p class="eyebrow">Atlas University · Computer Engineering</p>
+      <h2>Courses</h2>
+      <p class="lead">Courses I have taken in the Computer Engineering program at Atlas University.</p>
+
+      <table border="1">
+        <caption>My Courses</caption>
+        <thead>
+          <tr><th>No</th><th>Course Name</th><th>Topics</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Programming Fundamentals</td><td>Variables, conditions, loops, functions</td></tr>
+          <tr><td>2</td><td>Algorithms Basics</td><td>Searching, sorting, recursion</td></tr>
+          <tr><td>3</td><td>Computer Systems</td><td>Hardware, memory, operating systems</td></tr>
+          <tr><td>4</td><td>Mathematics for Engineering</td><td>Calculus, linear algebra</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th colspan="2">Total Courses</th><td>4</td></tr>
+        </tfoot>
+      </table>
+
+      <p>For more information: <a href="https://www.atlas.edu.tr" target="_blank" rel="noopener">Atlas University</a></p>
+    </section>
+
+    <!-- Side Menu -->
+    <aside id="SideMenu">
+      <h3>My Skills</h3>
+      <ul id="SkillList" style="display:none">
+        <li>Java</li>
+        <li>C</li>
+        <li>Object-Oriented Programming</li>
+        <li>Algorithms and Data Structures</li>
+        <li>Problem Solving</li>
+      </ul>
+      <button type="button" id="SkillButton" onclick="showSkills()">Show Skills</button>
+    </aside>
+
+    <!-- Footer -->
+    <footer id="Footer">
+      <p>Copyright &copy; 2026: <a href="mailto:ce.firat.demir@gmail.com">Fırat Demir</a> <a href="#Header" class="top-link">Back to top &uarr;</a></p>
+    </footer>
+
+  </div>
+</body>
+</html>
