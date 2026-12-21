@@ -73,6 +73,12 @@ mark {
     font-weight: 800;
 }
 
+/* the title is a link to the home page, it keeps the title color */
+#Header h1 a {
+    color: #111827;
+    text-decoration: none;
+}
+
 #Header h1 span {
     display: block;
     font-family: "Inter", Arial, sans-serif;
